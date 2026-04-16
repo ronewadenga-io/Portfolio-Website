@@ -477,7 +477,7 @@ nav ul li a.active{
   line-height: 1.6;
 }
 
-/* Career Card */
+/* Career Card section */
 .career-card{
     margin: 1.5rem auto;
     padding: 25px;
@@ -580,7 +580,8 @@ border: 2px solid transparent;
         }
 
         
-        /*  switch from to 2 columns */
+/* Responsive for mobile devices */
+        
         @media (max-width: 900px) {
             .projects {
                 grid-template-columns: repeat(2, 1fr);
@@ -596,7 +597,7 @@ border: 2px solid transparent;
 
         
             .projects {
-                grid-template-columns: 1fr;   /*  one column */
+                grid-template-columns: 1fr;   
                 gap: 20px;
             }
             
@@ -605,7 +606,7 @@ border: 2px solid transparent;
             }
             
             .card img {
-                height: 200px;   /*for  readability */
+                height: 200px;  
             }}
 
         @media (max-width: 480px) {
@@ -639,7 +640,7 @@ border: 2px solid transparent;
 
  
 
-/* CONTACT */
+/* Contact Section */
 
 #contact{
     margin: 0;
@@ -706,7 +707,7 @@ textarea {
     resize: none;
 }
 
-/* Button */
+
 button {
     padding: 15px;
     border: none;
@@ -725,7 +726,7 @@ button:hover {
                 0 0 40px #ff8800f1;
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
     .contact-container {
         flex-direction: column;
@@ -744,7 +745,7 @@ button:hover {
     width: 100%;
 }
 
-/* Text */
+
 .footer p{
     font-size: 20px;
     opacity: 0.7;
