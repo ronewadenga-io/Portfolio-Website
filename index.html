@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    
+    <div class="logo">R<span>D</span></div>
+    <div class="menu-toggle" id="navbar-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section id="home" class="home">
+
+<div class="home-text">
+<h1>Hello I`m <span>Ronewa</span> </h1>
+<h2>I`m  a <span> WEB DESIGNER & FRONT-END DEVELOPER.
+</span></h2>
+
+<p><b>Web designer and developer passionate about creating modern,
+     responsive websites that help businesses grow online.</b>
+</p>
+ <div class="icons">
+   
+    <a href="https://wa.me/27829249994"target="_blank">
+        <ion-icon name="logo-whatsapp"></ion-icon>
+    </a>
+
+    <a href="https://github.com/ronewadenga-io" target="_blank">
+        <ion-icon name="logo-github"></ion-icon>
+    </a>
+<a href="mailto:ronewadenga2005@gmail.com">
+    <ion-icon name="mail-outline"></ion-icon>
+</a>
+
+
+</div>
+ 
+</div>
+
+<div class="home-img">
+<img src="pic/lob.jpeg" alt="profile">
+</div>
+
+</section>
+
+
+<section id="about">
+
+<div class="about">
+    
+    <div class="about-img">
+        <img src="pic/lob.jpeg" alt="">
+    </div>
+
+    <div class="about-text">
+       <h2>About <span>Me</span></h2>
+   
+        <p>
+       I`m Ronewa Denga, a second-year 
+     Computer Science student
+         at the University of Venda.
+        I`ve completed foundational courses in programming<span class="more-text">, 
+        
+        discrete mathematics, and data structures, and 
+        I`m currently taking object-oriented programming,
+         database systems, and web development.
+        
+        I`ve maintained a solid academic record and
+         enjoy applying what I learn to small personal projects</span>
+        </p>
+
+        <button id="view-more-btn">View More</button>
+
+      
+       </div> 
+
+</div>
+
+</section>
+
+ <section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skills-box">
+        
+
+        <div class="skill" data-skill="java">Java</div>
+        <div class="skill" data-skill="cpp">C++</div>
+        <div class="skill" data-skill="html">HTML</div>
+        <div class="skill" data-skill="css">CSS</div>
+        <div class="skill" data-skill="js">JavaScript</div>
+       </div>   
+    
+
+   
+
+    
+    <div class="career-card">
+        <h3>Career goals</h3>
+        <p>
+            Currently focused on improving data structures and algorithms,
+            building practical projects, and preparing for internship opportunities
+            in software development or IT support.
+        </p>
+        <p>
+            Long-term goal is to become a software engineer or cybersecurity analyst
+            and pursue postgraduate studies in Computer Science or Data Science.
+        </p>
+    </div>
+
+</section>
+
+</section>
+<section id ="projects">
+<h2>My Projects</h2>
+<div class="projects">
+
+  <div class="card">
+    <img src="pic/porfolio.jpeg">
+    <h3>Portfolio Website</h3>
+    <p>A personal portfolio website built with HTML and CSS.</p>
+  </div>
+
+  
+
+  <div class="card">
+    <img src="pic/e-commerce.jpeg">
+    <h3>Sharon's Online Shopping System</h3>
+    <p>An online store with product listings and cart features, with HTML and CSS.</p>
+  </div>
+
+  <div class="card">
+    <img src="pic/java.project.jpeg">
+    <h3>ABC College</h3>
+    <p>A Student Management System for student information built with JAVA.</p>
+  </div>
+
+</div>
+
+</section>
+<div class="contact" id="contact">
+
+    <h2>Contact <span>Me</span></h2>
+
+    <div class="contact-container">
+
+        <div class="left">
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <input type="text" placeholder="Phone Number">
+            <input type="text" placeholder="Subject">
+        </div>
+
+        <div class="right">
+            <textarea placeholder="Your Message"></textarea>
+            <button>Send Message</button>
+        </div>
+
+    </div>
+    </div>
+</section>
+ 
+ <footer class="footer">
+   <div class="icons">
+    <a href="https://wa.me/27829249994"target="_blank">
+        <ion-icon name="logo-whatsapp"></ion-icon>
+    </a>
+
+    <a href="https://github.com/ronewadenga-io" target="_blank">
+        <ion-icon name="logo-github"></ion-icon>
+    </a>
+   <a href="mailto:ronewadenga2005@gmail.com">
+    <ion-icon name="mail-outline"></ion-icon>
+</a>
+
+</div>
+    
+
+  
+</footer>
+
+
+
+<script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+
+
+<script>
+    const menuToggle = document.getElementById('navbar-icon');
+    const nav = document.querySelector('nav ul');
+
+    menuToggle.addEventListener('click', () => {
+        nav.classList.toggle('active');
+    });
+
+    const viewMoreBtn = document.getElementById('view-more-btn');
+    const moreText = document.querySelector('.more-text');
+
+    viewMoreBtn.addEventListener('click', () => {
+        if (moreText.style.display === 'none' || moreText.style.display === '') {
+            moreText.style.display = 'inline';
+            viewMoreBtn.textContent = 'View Less';
+        } else {
+            moreText.style.display = 'none';
+            viewMoreBtn.textContent = 'View More';
+        }
+    });
+
+    // Skills modal functionality
+    const skills = document.querySelectorAll('.skill');
+    const modals = document.querySelectorAll('.modal');
+    const closes = document.querySelectorAll('.close');
+
+    skills.forEach(skill => {
+        skill.addEventListener('click', () => {
+            const skillType = skill.getAttribute('data-skill');
+            const modal = document.getElementById(skillType + '-modal');
+            modal.style.display = 'block';
+        });
+    });
+
+    closes.forEach(close => {
+        close.addEventListener('click', () => {
+            modals.forEach(modal => modal.style.display = 'none');
+        });
+    });
+
+    window.addEventListener('click', (event) => {
+        modals.forEach(modal => {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    });
+
+    
+    const navLinks = document.querySelectorAll('nav ul li a');
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.forEach(l => l.classList.remove('active'));
+            link.classList.add('active');
+        });
+    });
+</script>
+</body>
+</html>
